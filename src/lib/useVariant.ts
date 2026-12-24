@@ -1,7 +1,7 @@
 import { getContext, onDestroy } from 'svelte';
-import { writable, get } from 'svelte/store';
-import { ContextStateSymbol, type TContext } from './context.js';
+import { get, writable } from 'svelte/store';
 import type { IVariant } from 'unleash-proxy-client';
+import { ContextStateSymbol, type TContext } from './context.js';
 
 const variantHasChanged = (oldVariant: IVariant, newVariant?: IVariant): boolean => {
 	const variantsAreEqual =

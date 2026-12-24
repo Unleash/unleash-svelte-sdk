@@ -1,11 +1,11 @@
-import { afterEach, expect, test, vi } from 'vitest';
-import { flushSync, mount, unmount } from 'svelte';
 import type { ComponentProps } from 'svelte';
+import { flushSync, mount, unmount } from 'svelte';
 import { get } from 'svelte/store';
-import { InMemoryStorageProvider, UnleashClient } from 'unleash-proxy-client';
 import type { IConfig, IToggle } from 'unleash-proxy-client';
-import Provider from './Provider.test.svelte';
+import { InMemoryStorageProvider, UnleashClient } from 'unleash-proxy-client';
+import { afterEach, expect, test, vi } from 'vitest';
 import type { ObservedState } from './Probe.test.svelte';
+import Provider from './Provider.test.svelte';
 
 const components: Parameters<typeof unmount>[0][] = [];
 const clients: UnleashClient[] = [];

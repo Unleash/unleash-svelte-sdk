@@ -1,8 +1,8 @@
 <script module lang="ts">
-	import type useFlagType from './useFlag.js';
-	import type useVariantType from './useVariant.js';
-	import type useFlagsStatusType from './useFlagsStatus.js';
 	import type { UnleashClient } from 'unleash-proxy-client';
+	import type useFlagType from './useFlag.js';
+	import type useFlagsStatusType from './useFlagsStatus.js';
+	import type useVariantType from './useVariant.js';
 
 	export type ObservedState = ReturnType<typeof useFlagsStatusType> & {
 		flag: ReturnType<typeof useFlagType>;
@@ -14,9 +14,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 	import useFlag from './useFlag.js';
-	import useVariant from './useVariant.js';
 	import useFlagsStatus from './useFlagsStatus.js';
 	import useUnleashClient from './useUnleashClient.js';
+	import useVariant from './useVariant.js';
 
 	let { observe }: { observe: (state: ObservedState) => void } = $props();
 	const flag = useFlag('test');

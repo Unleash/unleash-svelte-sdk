@@ -3,10 +3,10 @@
 <script lang="ts">
 	import {
 		useFlag,
-		useVariant,
 		useFlagsStatus,
 		useUnleashClient,
-		useUnleashContext
+		useUnleashContext,
+		useVariant
 	} from '@unleash/proxy-client-svelte';
 
 	const enabled = useFlag('example');

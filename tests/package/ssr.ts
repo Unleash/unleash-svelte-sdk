@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { render } from 'svelte/server';
+import { type Config, config } from './config.js';
 import Legacy from './Legacy.svelte';
 import Runes from './Runes.svelte';
-import { config, type Config } from './config.js';
 
 const parents = [
 	(config: Config) => render(Legacy, { props: { config } }),

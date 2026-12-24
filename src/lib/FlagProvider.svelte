@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { setContext, onMount, onDestroy } from 'svelte';
-	import { ContextStateSymbol, type TContext } from './context.js';
-	import { UnleashClient } from 'unleash-proxy-client';
-	import type { IConfig, IMutableContext } from 'unleash-proxy-client';
+	import { onDestroy, onMount, setContext } from 'svelte';
 	import { writable } from 'svelte/store';
+	import type { IConfig, IMutableContext } from 'unleash-proxy-client';
+	import { UnleashClient } from 'unleash-proxy-client';
+	import { ContextStateSymbol, type TContext } from './context.js';
 
 	export let config: IConfig | undefined = undefined;
 	export let unleashClient: UnleashClient | undefined = undefined;
@@ -15,7 +15,7 @@
 	const flagsReady = writable(
 		Boolean(
 			currentClient?.isReady() ||
-			(!unleashClient && config?.bootstrap?.length && config.bootstrapOverride !== false)
+				(!unleashClient && config?.bootstrap?.length && config.bootstrapOverride !== false)
 		)
 	);
 	const flagsError = writable<unknown>(currentClient?.getError() ?? null);
