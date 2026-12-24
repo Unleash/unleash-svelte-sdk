@@ -1,5 +1,5 @@
+import type { FlagProvider } from '@unleash/proxy-client-svelte';
 import type { ComponentProps } from 'svelte';
-import { FlagProvider } from '@unleash/proxy-client-svelte';
 
 export type Config = NonNullable<ComponentProps<typeof FlagProvider>['config']>;
 

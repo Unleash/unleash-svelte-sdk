@@ -22,16 +22,14 @@
 		</p>
 	{/if}
 
-	<p style="max-width: 400px; margin: auto; padding: 20px">
-		Check out <a href="https://www.getunleash.io/">Unleash</a> - An open-source Feature Management Service
-		that allows you to manage your feature roll-out like a pro.
+	<p style="max-width: 400px; margin: auto; padding: 20px;">
+		Check out <a href="https://www.getunleash.io/">Unleash</a> - An open-source Feature Management
+		Service that allows you to manage your feature roll-out like a pro.
 	</p>
 
 	<p>See <code>README.md</code> for more information.</p>
 
-	<p>
-		Visit <a href="https://svelte.dev">svelte.dev</a> to learn how to build Svelte apps.
-	</p>
+	<p>Visit <a href="https://svelte.dev">svelte.dev</a> to learn how to build Svelte apps.</p>
 </main>
 
 <style>

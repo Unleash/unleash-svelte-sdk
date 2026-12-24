@@ -1,5 +1,5 @@
 import { getContext, onDestroy } from 'svelte';
-import { writable, get } from 'svelte/store';
+import { get, writable } from 'svelte/store';
 import { ContextStateSymbol, type TContext } from './context.js';
 
 const useFlag = (name: string) => {
